@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ꮇᴀɢɪᴄ ᎰᎷ — Mini App</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="badge-row">
+        <span class="pill">🎧 AUDIO &amp; STORY HUB</span>
+        <span class="pill pill-accent" id="roleBadge">Guest</span>
+      </div>
+      <h1 class="brand-title">{{ brand_name }}</h1>
+      <p class="subtitle">Serialized audio stories, episode catalogs, and instant Telegram access.</p>
+      <div class="user-card" id="userCard">
+        Loading Telegram profile...
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Featured Stories</h2>
+        <span class="muted">Tap a story to inquire</span>
+      </div>
+      <div id="storiesList" class="cards"></div>
+    </section>
+
+    <footer class="footer">
+      <span>Support: <strong>{{ support_handle }}</strong></span>
+      <button class="btn-secondary" id="closeBtn">Close Mini App</button>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
