@@ -26,7 +26,7 @@ STORIES = [
         "title": "King",
         "category": "Audio Drama • Serialized",
         "episodes": "Episodes 01 – 95",
-        "description": " gripping rise-to-power story crafted for uninterrupted audio listening.",
+        "description": "A gripping rise-to-power story crafted for uninterrupted audio listening.",
         "badge": "Popular",
     },
     {
@@ -73,9 +73,9 @@ def verify_init_data(init_data: str, bot_token: str) -> dict | None:
 @app.get("/", response_class=HTMLResponse)
 async def index(request: Request):
     return templates.TemplateResponse(
-        "index.html",
-        {
-            "request": request,
+        request=request,
+        name="index.html",
+        context={
             "brand_name": "Ꮇᴀɢɪᴄ ᎰᎷ",
             "support_handle": "@SilentKingKiller",
             "owner_id": OWNER_ID,
@@ -103,4 +103,5 @@ async def auth_webapp(request: Request):
         "ok": True,
         "user": user,
         "is_owner": user_id == OWNER_ID,
-    }
+}
+    
